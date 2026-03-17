@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Radhika Vashistha</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/projects.css" />
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+  <div id="floating-icons"></div>
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">RV <em>/ portfolio</em></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="certifications.html">Certs</a></li>
+      <li><a href="achievements.html">Awards</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main class="page-wrapper">
+    <div class="section">
+
+      <p class="section-label reveal">04 // projects</p>
+      <h1 class="section-title reveal d1">What I've <span class="hl">Built</span></h1>
+      <div class="section-divider reveal d2"></div>
+      <p class="section-sub reveal d2">Side projects and personal builds that solve real problems.</p>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal d1">
+          <div class="project-shimmer"></div>
+
+          <div class="project-header">
+            <span class="project-num">// 01</span>
+            <span class="project-date">Oct '25 – Nov '25</span>
+          </div>
+
+          <div>
+            <h2 class="project-name">Expense Tracker</h2>
+            <p class="project-tagline">Personal Finance Web App</p>
+          </div>
+
+          <div class="project-desc">
+            <ul>
+              <li>Responsive finance tracker built with React.js and Chart.js — improved user financial insight by <strong>40%</strong> through dynamic visualisations and automated calculations.</li>
+              <li>Dynamic pie and bar charts with filtering by category and date for in-depth financial analysis.</li>
+              <li>Intuitive React UI with localStorage/Firebase persistence, simplifying expense entry and real-time tracking.</li>
+            </ul>
+          </div>
+
+          <div class="project-stack">
+            <span class="tag">React.js</span>
+            <span class="tag">Chart.js</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">Firebase</span>
+          </div>
+
+          <div class="project-footer">
+            <a href="https://github.com/Arvee005" target="_blank" rel="noopener" class="btn">
+              <span>⎇</span><span>View on GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal d2">
+          <div class="project-shimmer"></div>
+
+          <div class="project-header">
+            <span class="project-num">// 02</span>
+            <span class="project-date">Mar '25 – Apr '25</span>
+          </div>
+
+          <div>
+            <h2 class="project-name">Gardenio</h2>
+            <p class="project-tagline">AI Gardening Assistant</p>
+          </div>
+
+          <div class="project-desc">
+            <ul>
+              <li>AI-driven gardening platform with personalised plant care tips and growth suggestions — boosted guidance accuracy by <strong>45%</strong>.</li>
+              <li>Smart automation features reduced manual effort and improved user interaction by <strong>40%</strong> with an eco-themed, clean interface.</li>
+              <li>Fully responsive and intuitive design boosted overall user engagement by <strong>35%</strong>.</li>
+            </ul>
+          </div>
+
+          <div class="project-stack">
+            <span class="tag">HTML5</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag purple">AI APIs</span>
+          </div>
+
+          <div class="project-footer">
+            <a href="https://github.com/Arvee005" target="_blank" rel="noopener" class="btn">
+              <span>⎇</span><span>View on GitHub</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="js/background.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/nav.js"></script>
+</body>
+</html>
